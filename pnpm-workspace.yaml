@@ -1,5 +1,11 @@
 packages:
   - packages/*
+overrides:
+  cross-spawn: '>=7.1.1'
+  proxy-addr: '>=2.0.8'
+  ws: '>=8.23.0'
+  qs: '>=6.16.2'
+  nanoid: '>=5.1.16'
 allowBuilds:
   '@j178/prek': true
   esbuild: true
